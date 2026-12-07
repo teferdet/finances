@@ -21,4 +21,4 @@ redis>=8.2.0,<9.0
 
 # Optional: Sentry error tracking
 # Set settings.sentry.dsn to enable; no-op if dsn is empty
-sentry-sdk>=3.0.1,<4.0
+sentry-sdk>=3.0.2,<4.0
