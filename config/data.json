@@ -205,6 +205,7 @@
         "BRK-B",
         "TSM",
         "V",
+        "ANT",
         "UNH",
         "MC.PA",
         "JPM",
@@ -384,6 +385,7 @@
         "SNX",
         "AIOZ",
         "MINA",
-        "CFX"
+        "CFX",
+        "GRAM"
     ]
 }
